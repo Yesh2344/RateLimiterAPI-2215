@@ -22,3 +22,5 @@ RateLimiterAPI is a production‑ready REST service written in Go that demonstra
 - `git`
 
 ### Installation
+
+<!-- minor polish -->
