@@ -1,0 +1,10 @@
+server:
+  port: 8080
+
+rate_limiter:
+  rps: 5          # requests per second per IP
+  burst: 10       # maximum burst size
+
+log:
+  level: "info"
+  format: "json"
