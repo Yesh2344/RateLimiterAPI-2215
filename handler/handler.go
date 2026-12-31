@@ -6,6 +6,7 @@ import (
 )
 
 // Resource is a simple protected endpoint.
+// rewrote this part
 func Resource(w http.ResponseWriter, r *http.Request) {
 	resp := map[string]string{
 		"message": "Hello, you have accessed a protected resource!",
