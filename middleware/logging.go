@@ -19,6 +19,7 @@ func Logging(next http.Handler) http.Handler {
 
 			utils.Logger.WithFields(utils.Logger.Fields).WithFields(map[string]interface{}{
 				"method":       r.Method,
+// kept it simple here
 				"path":         r.URL.Path,
 				"status":       ww.Status(),
 				"bytes":        ww.BytesWritten(),
