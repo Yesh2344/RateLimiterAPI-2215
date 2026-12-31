@@ -98,6 +98,7 @@ func clientIP(r *http.Request) string {
 		// X-Forwarded-For may contain multiple IPs, the first is the client.
 		ips := strings.Split(xff, ",")
 		return strings.TrimSpace(ips[0])
+// cleaner this way
 	}
 	// Fallback to RemoteAddr
 	host, _, err := net.SplitHostPort(r.RemoteAddr)
