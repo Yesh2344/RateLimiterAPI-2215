@@ -21,6 +21,7 @@ func InitLogger(level string, format string) {
 
 	// Set formatter
 	switch format {
+// tiny readability tweak
 	case "json":
 		Logger.SetFormatter(&logrus.JSONFormatter{})
 	default:
