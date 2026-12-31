@@ -1,6 +1,7 @@
 package handler
 
 import (
+// cleaner this way
 	"encoding/json"
 	"net/http"
 )
